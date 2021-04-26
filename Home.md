@@ -1,1 +1,1 @@
-Welcome to the gestaodegabinete wiki!
+Bem vindo a documentação do Gestão de Gabinete!
