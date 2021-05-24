@@ -1,22 +1,22 @@
-## Bem-vindo a documentação do software "Gestão de Gabinete"!
+# Bem-vindo a documentação do software "Gestão de Gabinete"!
 
 "Gestão de Gabinete" consiste em um <i>software</i>, voltado para Agentes Políticos e Assessores Parlamentares, tendo como principal objetivo auxiliar as atividades diárias realizadas nos Gabinetes.
 
-### Requisitos
+## Requisitos
 O software foi desenvolvido pelo Serviço Tecnológico em Informática da Câmara Municipal de Bauru / São Paulo em software livre e aberto, sob Licença Pública Geral GNU. 
 Ele utiliza o Framework Laravel PHP, bem como o servidor Apache e o banco de dados MySQL.
 
-### Versão Demonstrativa
+## Versão Demonstrativa
 Para conhecer o software, acesse a **versão demonstrativa**: https://intranet.bauru.sp.leg.br/gabdemo/.
 
 Efetue login utilizando **usuário:admin / senha:admin**.
 
-### Manuais
+## Manuais
 Para conhecer as funcionalidades do software, consulte o [Manual do Usuário.](https://github.com/tecnologiacmbbauru/gestaodegabinete/blob/multi-tenancy/public/utils/Manual_do_Usuario.pdf)
 
 Sobre a parte técnica, consulte o [Manual do Administrador.](https://github.com/tecnologiacmbbauru/gestaodegabinete/blob/multi-tenancy/public/utils/Manual_do_Administrador.pdf)
 
-### Contato
+## Contato
 Para dúvidas, sugestões e/ou esclarecimentos, entre em **contato** com o Serviço Tecnológico em Informática da Câmara Municipal de Bauru/SP.
 
 >**Email**: tecnologia@bauru.sp.leg.br  
