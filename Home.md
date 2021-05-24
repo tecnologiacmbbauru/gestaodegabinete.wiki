@@ -12,10 +12,11 @@ Para conhecer o software, acesse a **versão demonstrativa**: https://intranet.b
 Efetue login utilizando **usuário:admin / senha:admin**.
 
 ### Manuais
-Para conhecer as funcionalidades do software, consulte o **[Manual do Usuário.]**(https://github.com/tecnologiacmbbauru/gestaodegabinete/blob/main/public/utils/Manual_do_Usuario.pdf)
+Para conhecer as funcionalidades do software, consulte o **[Manual do Usuário.]**
+(https://github.com/tecnologiacmbbauru/gestaodegabinete/blob/multi-tenancy/public/utils/Manual_do_Usuario.pdf)
 
-Sobre a parte técnica, consulte o **[Manual do Administrador.]**(https://github.com/tecnologiacmbbauru/gestaodegabinete/blob/main/public/utils/Manual_do_Administrador.pdf)
-
+Sobre a parte técnica, consulte o **[Manual do Administrador.]**
+(https://github.com/tecnologiacmbbauru/gestaodegabinete/blob/multi-tenancy/public/utils/Manual_do_Administrador.pdf)
 
 ### Contato
 Para dúvidas, sugestões e/ou esclarecimentos, entre em **contato** com o Serviço Tecnológico em Informática da Câmara Municipal de Bauru/SP.
