@@ -1,5 +1,3 @@
-# Instalação e Configuração
-
 ## Pré-Requisitos 
 Para o software funcionar corretamente, é necessário instalar o [Composer](https://getcomposer.org/)- gerenciador de dependências e bibliotecas para softwares PHP.
 
