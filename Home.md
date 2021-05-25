@@ -9,6 +9,11 @@ O software foi desenvolvido pelo **Serviço Tecnológico em Informática da Câm
 ## Requisitos
 O software utiliza o Framework Laravel PHP, bem como o servidor Apache e o banco de dados MySQL.
 
+## Módulos externos
+Este software utiliza **webservice gratuito <a href="https://viacep.com.br/">Via CEP</a>** no cadastro de Pessoas para consultar Códigos de Endereçamento Postal (CEP) do Brasil.
+
+A Agenda utilizada no software exibe eventos do **Google Agenda**. Para utilizá-la, é necessário cadastrar as Chaves do Google Agenda.
+
 ## Versão Demonstrativa
 Para conhecer o software, acesse a **versão demonstrativa**: https://intranet.bauru.sp.leg.br/gabdemo/.
 
