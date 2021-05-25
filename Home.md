@@ -1,4 +1,4 @@
-## Bem-vindo a documentação do software "Gestão de Gabinete"!
+## Bem-vindo(a) a Documentação do software "Gestão de Gabinete"!
 
 "Gestão de Gabinete" consiste em um <i>software</i>, voltado para Agentes Políticos e Assessores Parlamentares, tendo como principal objetivo auxiliar as atividades diárias realizadas nos Gabinetes.
 
