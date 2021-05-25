@@ -4,6 +4,7 @@
 
 ## Requisitos
 O software foi desenvolvido pelo Serviço Tecnológico em Informática da Câmara Municipal de Bauru / São Paulo em software livre e aberto, sob Licença Pública Geral GNU. 
+
 Ele utiliza o Framework Laravel PHP, bem como o servidor Apache e o banco de dados MySQL.
 
 ## Versão Demonstrativa
