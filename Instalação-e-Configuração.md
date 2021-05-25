@@ -1,7 +1,7 @@
-## Pré-Requisitos 
+# Pré-Requisitos 
 Para o software funcionar corretamente, é necessário instalar o [Composer](https://getcomposer.org/)- gerenciador de dependências e bibliotecas para softwares PHP.
 
-## Instalação
+# Instalação
 Primeiro, execute o comando para clonar o projeto do GitHub:
 
 **_git clone --branch multi-tenancy https://github.com/tecnologiacmbbauru/gestaodegabinete.git_**
@@ -31,7 +31,7 @@ Copie o arquivo _.env.example_, renomeie a cópia para **.env** e altere conform
 **Atenção:** Certifique-se de que o usuário do banco de dados, definido neste arquivo, tenha todas permissões necessárias (deve ser super usuário).
 
 
-## Configurações para funcionamento do sistema
+# Configurações para funcionamento do sistema
  Defina uma nova chave para o sistema (no arquivo .env), utilizando o comando:
 
  **_php artisan key:generate_**
